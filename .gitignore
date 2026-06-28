@@ -1,0 +1,45 @@
+# dependencies
+node_modules
+.pnp
+.pnp.js
+
+# build
+dist
+dist-ssr
+*.local
+
+# editor / os
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# env
+.env
+.env.*
+!.env.example
+
+# loose source assets (kept locally, copied into /public)
+/WhatsApp*.jpg
+/WhatsApp*.jpeg
+/straight.jpg
+/Harshit_Atri_Python.pdf
+/Harshit_Atri_Backend_Java.pdf
+/Screenshot*.png
+
+# typescript build info
+*.tsbuildinfo
+
+# local tooling
+.claude/
